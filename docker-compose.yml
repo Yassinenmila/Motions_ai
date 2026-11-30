@@ -1,0 +1,9 @@
+services:
+
+  app:
+    build: .
+    ports:
+      -"8000:8501"
+    volume:
+      - .:/app
+    command: streamlit run app/app.py --server.address=0.0.0.0
