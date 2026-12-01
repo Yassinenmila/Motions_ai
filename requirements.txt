@@ -13,3 +13,4 @@ keras-tuner
 imbalanced-learn
 fsspec 
 huggingface_hub
+wordcloud
